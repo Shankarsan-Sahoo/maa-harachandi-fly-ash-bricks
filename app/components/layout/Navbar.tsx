@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type MouseEvent } from "react";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
 import { Menu, X } from "lucide-react";
@@ -49,6 +49,15 @@ export function Navbar() {
   const isActive = (id: string) =>
     onHome ? active === id : (id === "about" && pathname === "/about") || (id === "products" && pathname === "/products") || (id === "contact" && pathname === "/contact");
 
+  /** On the home page the logo and Home point at the page we are already on, so scroll to the top instead of doing nothing. */
+  const goHome = (e: MouseEvent<HTMLAnchorElement>) => {
+    if (pathname !== "/") return;
+    e.preventDefault();
+    setOpen(false);
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+  };
+
   return (
     <header
       className={cn(
@@ -57,7 +66,7 @@ export function Navbar() {
       )}
     >
       <div className="mx-auto flex h-[72px] max-w-[1320px] items-center justify-between px-5 sm:px-8">
-        <Link href="/" className="focus-ring flex items-center gap-3" aria-label={`${site.name} home`}>
+        <Link href="/" onClick={goHome} className="focus-ring flex items-center gap-3" aria-label={`${site.name} home`}>
           <Image
             src={solid ? "/logo/logo-mark.png" : "/logo/logo-mark-light.png"}
             alt="" width={44} height={40} priority className="h-10 w-auto"
@@ -75,6 +84,7 @@ export function Navbar() {
             <Link
               key={n.id}
               href={n.href}
+              onClick={n.href === "/" ? goHome : undefined}
               aria-current={isActive(n.id) ? "page" : undefined}
               className={cn(
                 "focus-ring relative px-3 py-2 text-sm font-medium transition-colors",

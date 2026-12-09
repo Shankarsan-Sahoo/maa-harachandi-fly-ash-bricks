@@ -11,6 +11,18 @@ const layout = [
   "col-span-2 row-span-2", "", "", "", "", "col-span-2 md:col-span-4", "", "",
 ];
 
+/** Tiles 1 and 6 span more than one column, so they need their own sizes or the browser fetches a thumbnail. */
+const sizes = [
+  "(min-width: 768px) 50vw, 100vw",
+  "(min-width: 768px) 25vw, 50vw",
+  "(min-width: 768px) 25vw, 50vw",
+  "(min-width: 768px) 25vw, 50vw",
+  "(min-width: 768px) 25vw, 50vw",
+  "(min-width: 1360px) 1290px, 100vw",
+  "(min-width: 768px) 25vw, 50vw",
+  "(min-width: 768px) 25vw, 50vw",
+];
+
 export function Gallery() {
   const [i, setI] = useState<number | null>(null);
   const opener = useRef<HTMLElement | null>(null);
@@ -43,7 +55,7 @@ export function Gallery() {
                   className="focus-ring absolute inset-0 h-full w-full text-left"
                   aria-label={`Open image: ${g.label}`}
                 >
-                  <Image src={g.src} alt={g.alt} fill sizes="(min-width:768px) 25vw, 50vw" className="object-cover transition-transform duration-700 group-hover:scale-105" />
+                  <Image src={g.src} alt={g.alt} fill sizes={sizes[n] ?? "(min-width: 768px) 25vw, 50vw"} className="object-cover transition-transform duration-700 group-hover:scale-105" />
                   <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy/85 to-transparent p-3 pt-8 text-xs font-semibold uppercase tracking-[0.15em] text-white opacity-100 transition-opacity md:opacity-0 md:group-hover:opacity-100">{g.label}</span>
                 </button>
               </li>

@@ -33,8 +33,8 @@ export const site = {
     placeUrl:
       "https://www.google.com/maps/place/MAA+HARACHANDI+FLY+ASH+BRICKS/data=!4m2!3m1!1s0x0:0x9eb7fb9058c138a8",
     shareUrl: "https://share.google/J4SPPJsdOVlzu6Gjp",
-    embedUrl:
-      "https://www.google.com/maps?q=MAA+HARACHANDI+FLY+ASH+BRICKS+Niladripur+Odisha+752094&output=embed",
+    // No iframe embed: Google's own listing card shows the old road name, so the
+    // location is presented as our own card with links to Maps instead.
     directionsUrl:
       "https://www.google.com/maps/dir/?api=1&destination=MAA+HARACHANDI+FLY+ASH+BRICKS+Niladripur+Odisha",
   },

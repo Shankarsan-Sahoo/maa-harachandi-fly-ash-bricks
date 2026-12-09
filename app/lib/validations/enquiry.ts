@@ -8,6 +8,24 @@ export const normalisePhone = (value: string) => {
   return digits;
 };
 
+/** Live input mask for the phone box: digits only, a pasted +91 or 0 prefix dropped, and never more than 10 digits. */
+export const phoneInput = (value: string) => {
+  let digits = value.replace(/\D/g, "");
+  if (digits.length > 10 && digits.length <= 12 && digits.startsWith("91")) digits = digits.slice(2);
+  if (digits.length > 10 && digits.startsWith("0")) digits = digits.slice(1);
+  return digits.slice(0, 10);
+};
+
+/** Live input mask for the name box: letters (English, Devanagari, Odia), spaces and . ' - only. */
+export const nameInput = (value: string, max = 80) =>
+  value
+    .replace(/[^A-Za-z\u0900-\u097F\u0B00-\u0B7F\s.'-]/g, "")
+    .replace(/\s{2,}/g, " ")
+    .slice(0, max);
+
+/** Live input mask for the quantity box: digits, commas, dots and spaces only. */
+export const quantityInput = (value: string, max = 20) => value.replace(/[^0-9.,]/g, "").slice(0, max);
+
 /** Trim, drop control characters, and collapse runs of whitespace before anything is sent. */
 export const clean = (value: string, max = 500) =>
   value
@@ -25,7 +43,7 @@ export const enquirySchema = z.object({
     .trim()
     .min(2, "Please enter your full name")
     .max(80, "Please keep your name under 80 characters")
-    .regex(/^[A-Za-z\u0900-\u097F][A-Za-z\u0900-\u097F\s.'-]*$/, "Use letters only in your name"),
+    .regex(/^[A-Za-z\u0900-\u097F\u0B00-\u0B7F][A-Za-z\u0900-\u097F\u0B00-\u0B7F\s.'-]*$/, "Use letters only in your name"),
   phone: z
     .string()
     .trim()
@@ -43,7 +61,7 @@ export const enquirySchema = z.object({
     .string()
     .trim()
     .max(60, "Please keep this under 60 characters")
-    .refine((v) => v === "" || /\d/.test(v), "Enter a quantity, for example 10,000 bricks")
+    .refine((v) => v === "" || /\d/.test(v), "Enter a quantity in numbers, for example 10,000")
     .optional(),
   location: z
     .string()

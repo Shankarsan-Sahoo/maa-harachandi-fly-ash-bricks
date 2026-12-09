@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #10243e;
+  --orange: #f36b21;
+  --warm: #fafaf8;
+  --concrete: #737b84;
+  --charcoal: #171c23;
+  --light: #f2f3f4;
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-orange: var(--orange);
+  --color-warm: var(--warm);
+  --color-concrete: var(--concrete);
+  --color-charcoal: var(--charcoal);
+  --color-light: var(--light);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-manrope);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--warm);
+  color: var(--charcoal);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-manrope), system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+::selection { background: var(--orange); color: white; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+}
+
+.focus-ring:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+
+@keyframes scrollcue {
+  0% { transform: translateY(-100%); }
+  60%, 100% { transform: translateY(100%); }
+}
+.scrollcue { animation: scrollcue 1.8s cubic-bezier(.6,0,.3,1) infinite; }
+
+@keyframes waring {
+  0% { transform: scale(1); opacity: 0.55; }
+  80%, 100% { transform: scale(1.7); opacity: 0; }
+}
+.wa-ring { animation: waring 2.4s cubic-bezier(.2,.6,.3,1) infinite; z-index: -1; }
+.wa-ring-2 { animation-delay: 1.2s; }

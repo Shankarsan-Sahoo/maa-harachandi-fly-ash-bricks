@@ -6,7 +6,7 @@ import { CTA } from "@/components/sections/CTA";
 
 export const metadata: Metadata = {
   title: "Fly Ash Bricks, Supplier in Nayagarh and Odisha",
-  description: "Fly ash bricks and bulk supply from MAA HARACHANDI FLY ASH BRICKS, near Bahadajhola and Odagaon, Nayagarh, Odisha. Enquire for sizes, grades and quotes.",
+  description: "Fly ash bricks and bulk supply from MAA HARACHANDI FLY ASH BRICKS, near Niladripur and Odagaon, Nayagarh, Odisha. Enquire for sizes, grades and quotes.",
   alternates: { canonical: "/products" },
 };
 

@@ -4,7 +4,7 @@ import { Contact } from "@/components/sections/Contact";
 
 export const metadata: Metadata = {
   title: "Contact and Request a Quote | Fly Ash Bricks, Nayagarh",
-  description: "Contact MAA HARACHANDI FLY ASH BRICKS at Bahadajhola, Niladripur, Nayagarh, Odisha. Send an enquiry for fly ash bricks and bulk orders.",
+  description: "Contact MAA HARACHANDI FLY ASH BRICKS at Niladripur, Nayagarh, Odisha. Send an enquiry for fly ash bricks and bulk orders.",
   alternates: { canonical: "/contact" },
 };
 

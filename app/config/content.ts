@@ -13,7 +13,7 @@ export const reasons = [
   { icon: "truck", title: "Reliable Supply", text: "Planned production and dispatch so your site is not left waiting." },
   { icon: "handshake", title: "Professional Service", text: "Clear answers on availability, quantities and delivery." },
   { icon: "hardhat", title: "Construction-focused Products", text: "Made for walls that people live and work behind." },
-  { icon: "pin", title: "Local Accessibility", text: "Based at Bahadajhola, Niladripur, close to Nayagarh sites." },
+  { icon: "pin", title: "Local Accessibility", text: "Based at Niladripur, close to Nayagarh sites." },
   { icon: "boxes", title: "Bulk Enquiry Support", text: "Builders, contractors and dealers can ask for volume quotes." },
 ] as const;
 

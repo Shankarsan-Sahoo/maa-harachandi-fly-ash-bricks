@@ -15,7 +15,6 @@ export function localBusinessJsonLd() {
     ...(site.email ? { email: site.email } : {}),
     address: {
       "@type": "PostalAddress",
-      streetAddress: site.address.street,
       addressLocality: site.address.locality,
       addressRegion: site.address.region,
       postalCode: site.address.postalCode,

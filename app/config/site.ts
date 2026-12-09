@@ -14,7 +14,7 @@ export const site = {
   shortName: "Maa Harachandi",
   tagline: "Stronger Foundation. Brighter Tomorrow.",
   description:
-    "Fly ash brick manufacturer in Bahadajhola, Niladripur, Nayagarh, Odisha. Dependable fly ash bricks for builders, contractors, developers, dealers and homeowners. Bulk enquiries welcome.",
+    "Fly ash brick manufacturer in Niladripur, Nayagarh, Odisha. Dependable fly ash bricks for builders, contractors, developers, dealers and homeowners. Bulk enquiries welcome.",
   url:
     env("NEXT_PUBLIC_SITE_URL") ??
     (process.env.VERCEL_PROJECT_PRODUCTION_URL
@@ -22,9 +22,7 @@ export const site = {
       : "http://localhost:3000"),
   address: {
     // Taken from the business's Google Maps listing.
-    street: "5272+R67, Mahipur - Bahadajhola Rd",
     locality: "Niladripur",
-    area: "Bahadajhola",
     district: "Nayagarh",
     region: "Odisha",
     postalCode: "752094",
@@ -45,7 +43,7 @@ export const site = {
   whatsapp: env("NEXT_PUBLIC_WHATSAPP") ?? "917008728967", // enquiries go here (digits with country code)
   email: env("NEXT_PUBLIC_EMAIL"),
   hours: env("NEXT_PUBLIC_HOURS"), // e.g. "Mon to Sat, 9 AM to 6 PM"
-  serviceAreas: ["Bahadajhola", "Niladripur", "Odagaon", "Nayagarh", "Odisha"],
+  serviceAreas: ["Niladripur", "Odagaon", "Nayagarh", "Odisha"],
 } as const;
 
 export const nav = [
@@ -58,7 +56,7 @@ export const nav = [
 ] as const;
 
 export const fullAddress = () =>
-  `${site.address.street}, ${site.address.locality}, ${site.address.district}, ${site.address.region} ${site.address.postalCode}`;
+  `${site.address.locality}, ${site.address.district}, ${site.address.region} ${site.address.postalCode}`;
 
 export const telHref = () => (site.phone ? `tel:${site.phone.replace(/[^+\d]/g, "")}` : null);
 

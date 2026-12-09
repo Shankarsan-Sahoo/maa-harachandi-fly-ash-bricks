@@ -19,7 +19,7 @@ export function About() {
           <SectionHeading eyebrow="About Us" title="Built on Strength. Driven by Quality." />
           <Reveal delay={0.1} className="mt-8 space-y-5 text-lg leading-relaxed text-charcoal/80">
             <p>
-              MAA HARACHANDI FLY ASH BRICKS manufactures fly ash bricks at Bahadajhola, Niladripur in Nayagarh, Odisha,
+              MAA HARACHANDI FLY ASH BRICKS manufactures fly ash bricks at Niladripur in Nayagarh, Odisha,
               for walls that are built to last.
             </p>
             <p>

@@ -16,14 +16,14 @@ export const viewport: Viewport = { themeColor: "#10243E", width: "device-width"
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Fly Ash Bricks in Nayagarh | Maa Harachandi Fly Ash Bricks, Bahadajhola",
+    default: "Fly Ash Bricks in Nayagarh | Maa Harachandi Fly Ash Bricks, Niladripur",
     template: "%s | Maa Harachandi Fly Ash Bricks",
   },
   description: site.description,
   keywords: [
     "fly ash bricks in Nayagarh",
     "fly ash brick manufacturer in Nayagarh",
-    "fly ash bricks near Bahadajhola",
+    "fly ash bricks near Niladripur",
     "fly ash brick supplier in Odisha",
     "fly ash bricks near Odagaon",
     "Maa Harachandi Fly Ash Bricks",

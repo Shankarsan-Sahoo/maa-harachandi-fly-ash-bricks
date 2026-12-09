@@ -16,7 +16,7 @@ export function Footer() {
             <Image src="/logo/logo-horizontal-light.png" alt={site.name} width={260} height={81} className="h-14 w-auto" />
           </HomeLogoLink>
           <p className="mt-6 max-w-md text-sm leading-relaxed">
-            Fly ash brick manufacturer at Bahadajhola, Niladripur, Nayagarh, Odisha. Supplying builders, contractors,
+            Fly ash brick manufacturer at Niladripur, Nayagarh, Odisha. Supplying builders, contractors,
             developers, dealers and homeowners with a focus on consistency and reliability.
           </p>
           <p className="mt-6 text-xs font-semibold uppercase tracking-[0.2em] text-orange">{site.tagline}</p>

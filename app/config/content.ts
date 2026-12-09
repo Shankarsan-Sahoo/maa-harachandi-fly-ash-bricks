@@ -18,18 +18,18 @@ export const reasons = [
 ] as const;
 
 export const applications = [
-  { title: "Residential Buildings", image: "/images/building.jpg", alt: "Two-storey house under construction with brick walls", text: "Homes and apartment blocks." },
-  { title: "Boundary Walls", image: "/images/wall.jpg", alt: "Brick boundary wall of an institutional building", text: "Compound and enclosure walls." },
-  { title: "Commercial Construction", image: "/images/yard-pallets-wide.jpg", alt: "Pallets of stacked bricks in the open yard beside the production shed", text: "Shops, offices and showrooms." },
-  { title: "Institutional Buildings", image: "/images/wall.jpg", alt: "Institutional building with brick walls", text: "Schools and public buildings." },
-  { title: "Infrastructure Projects", image: "/images/pallet-mhfb.jpg", alt: "Pallet of stacked bricks marked MHFB", text: "Site walls and support structures." },
+  { title: "Residential Buildings", image: "/images/building.webp", alt: "Two-storey house under construction with brick walls", text: "Homes and apartment blocks." },
+  { title: "Boundary Walls", image: "/images/wall.webp", alt: "Brick boundary wall of an institutional building", text: "Compound and enclosure walls." },
+  { title: "Commercial Construction", image: "/images/yard-pallets-wide.webp", alt: "Pallets of stacked bricks in the open yard beside the production shed", text: "Shops, offices and showrooms." },
+  { title: "Institutional Buildings", image: "/images/wall.webp", alt: "Institutional building with brick walls", text: "Schools and public buildings." },
+  { title: "Infrastructure Projects", image: "/images/pallet-mhfb.webp", alt: "Pallet of stacked bricks marked MHFB", text: "Site walls and support structures." },
 ] as const;
 
 export const gallery = [
-  { src: "/images/yard-pallets-wide.jpg", alt: "Wide view of the brick yard with pallets of stacked bricks and the production shed", label: "Brick yard" },
-  { src: "/images/shed-machine.jpg", alt: "Brick-making machine, wheelbarrows and mixer inside the covered shed", label: "Production shed" },
-  { src: "/images/mixing-machine.jpg", alt: "Mixing pan and brick-making machine under the steel shed", label: "Mixing and moulding" },
-  { src: "/images/brick-closeup.jpg", alt: "Close-up of a stacked brick embossed with MHFB", label: "MHFB bricks" },
-  { src: "/images/pallet-mhfb.jpg", alt: "Pallet of stacked bricks, each embossed MHFB, with trees behind", label: "Stacked pallets" },
-  { src: "/images/yard-pallets.jpg", alt: "Rows of brick pallets in the yard", label: "Stock yard" },
+  { src: "/images/yard-pallets-wide.webp", alt: "Wide view of the brick yard with pallets of stacked bricks and the production shed", label: "Brick yard" },
+  { src: "/images/shed-machine.webp", alt: "Brick-making machine, wheelbarrows and mixer inside the covered shed", label: "Production shed" },
+  { src: "/images/mixing-machine.webp", alt: "Mixing pan and brick-making machine under the steel shed", label: "Mixing and moulding" },
+  { src: "/images/brick-closeup.webp", alt: "Close-up of a stacked brick embossed with MHFB", label: "MHFB bricks" },
+  { src: "/images/pallet-mhfb.webp", alt: "Pallet of stacked bricks, each embossed MHFB, with trees behind", label: "Stacked pallets" },
+  { src: "/images/yard-pallets.webp", alt: "Rows of brick pallets in the yard", label: "Stock yard" },
 ] as const;

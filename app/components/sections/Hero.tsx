@@ -15,7 +15,7 @@ export function Hero() {
   return (
     <section id="home" className="relative isolate flex min-h-[100svh] items-end overflow-hidden bg-navy text-white lg:items-center">
       <motion.div initial={{ scale: 1.08 }} animate={{ scale: 1 }} transition={{ duration: 2.2, ease }} className="absolute inset-0 -z-20">
-        <Image src="/images/yard-pallets-wide.jpg" alt="Pallets of stacked bricks in the yard beside the production shed" fill priority sizes="100vw" className="object-cover" />
+        <Image src="/images/yard-pallets-wide.webp" alt="Pallets of stacked bricks in the yard beside the production shed" fill priority sizes="100vw" className="object-cover" />
       </motion.div>
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-navy via-navy/80 to-navy/10 max-lg:bg-gradient-to-t max-lg:from-navy/95 max-lg:via-navy/65 max-lg:to-navy/15" />
       <div className="absolute inset-x-0 bottom-0 -z-10 h-1 bg-orange" />

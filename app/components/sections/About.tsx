@@ -8,7 +8,7 @@ export function About() {
       <div className="mx-auto grid max-w-[1320px] items-center gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:gap-20">
         <div className="relative lg:col-span-6">
           <Reveal>
-            <ParallaxImage src="/images/shed-machine.jpg" alt="Brick-making machine, wheelbarrows and mixer inside the covered shed" sizes="(min-width:1024px) 50vw, 100vw" className="aspect-[4/5] w-full" />
+            <ParallaxImage src="/images/shed-machine.webp" alt="Brick-making machine, wheelbarrows and mixer inside the covered shed" sizes="(min-width:1024px) 50vw, 100vw" className="aspect-[4/5] w-full" />
           </Reveal>
           <div className="absolute -bottom-6 right-0 hidden w-60 bg-navy p-6 text-white shadow-xl sm:block lg:-right-8">
             <p className="font-display text-xl font-extrabold leading-snug">Stronger Foundation. Brighter Tomorrow.</p>

@@ -17,7 +17,17 @@ export function Contact() {
             <div>
               <h3 className="text-xl font-extrabold text-navy">{site.name}</h3>
               <ul className="mt-5 space-y-4 text-charcoal/85">
-                <li className="flex gap-4"><MapPin className="mt-1 size-5 shrink-0 text-orange" aria-hidden /><address className="not-italic leading-relaxed">{fullAddress()}</address></li>
+                <li className="flex gap-4">
+                  <a
+                    href={site.maps.placeUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="focus-ring flex gap-4 hover:text-navy"
+                  >
+                    <MapPin className="mt-1 size-5 shrink-0 text-orange" aria-hidden />
+                    <address className="not-italic leading-relaxed">{fullAddress()}</address>
+                  </a>
+                </li>
                 {tel && <li className="flex gap-4"><Phone className="mt-1 size-5 shrink-0 text-orange" aria-hidden /><a href={tel} className="focus-ring font-semibold text-navy">{site.phone}</a></li>}
                 {wa && <li className="flex gap-4"><MessageCircle className="mt-1 size-5 shrink-0 text-orange" aria-hidden /><a href={wa} target="_blank" rel="noopener noreferrer" className="focus-ring font-semibold text-navy">Chat on WhatsApp</a></li>}
                 {site.email && <li className="flex gap-4"><Mail className="mt-1 size-5 shrink-0 text-orange" aria-hidden /><a href={`mailto:${site.email}`} className="focus-ring font-semibold text-navy">{site.email}</a></li>}

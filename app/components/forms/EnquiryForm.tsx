@@ -4,7 +4,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useSearchParams } from "next/navigation";
 import { CheckCircle2, Loader2, AlertCircle } from "lucide-react";
-import { enquirySchema, type EnquiryInput } from "@/lib/validations/enquiry";
+import { clean, enquirySchema, normalisePhone, type EnquiryInput } from "@/lib/validations/enquiry";
 import { site, telHref, whatsappHref } from "@/config/site";
 
 type Status = "idle" | "loading" | "success" | "error";
@@ -20,6 +20,7 @@ export function EnquiryForm() {
     register, handleSubmit, reset, setValue, formState: { errors },
   } = useForm<EnquiryInput>({
     resolver: zodResolver(enquirySchema),
+    mode: "onTouched",
     defaultValues: { name: "", phone: "", email: "", product: "", quantity: "", location: "", message: "", website: "" },
   });
 
@@ -34,13 +35,13 @@ export function EnquiryForm() {
     setStatus("loading");
     const lines = [
       "New enquiry from the website",
-      `Name: ${v.name}`,
-      `Phone: ${v.phone}`,
-      v.email ? `Email: ${v.email}` : null,
-      `Product: ${v.product}`,
-      v.quantity ? `Quantity: ${v.quantity}` : null,
-      `Delivery location: ${v.location}`,
-      v.message ? `Message: ${v.message}` : null,
+      `Name: ${clean(v.name, 80)}`,
+      `Phone: ${normalisePhone(v.phone)}`,
+      v.email ? `Email: ${clean(v.email, 120)}` : null,
+      `Product: ${clean(v.product, 120)}`,
+      v.quantity ? `Quantity: ${clean(v.quantity, 60)}` : null,
+      `Delivery location: ${clean(v.location, 120)}`,
+      v.message ? `Message: ${clean(v.message, 500)}` : null,
     ].filter(Boolean) as string[];
     const link = whatsappHref(lines.join("\n"));
     if (!link) {
@@ -82,12 +83,12 @@ export function EnquiryForm() {
       </div>
       <div>
         <label htmlFor="phone" className="text-sm font-semibold text-navy">Phone Number *</label>
-        <input id="phone" type="tel" inputMode="tel" autoComplete="tel" aria-invalid={!!errors.phone} aria-describedby="phone-e" className={field} {...register("phone")} />
+        <input id="phone" type="tel" inputMode="numeric" autoComplete="tel-national" placeholder="10-digit mobile number" aria-invalid={!!errors.phone} aria-describedby="phone-e" className={field} {...register("phone")} />
         <p id="phone-e" className="mt-1 min-h-5 text-sm text-red-700">{err("phone")}</p>
       </div>
       <div>
         <label htmlFor="email" className="text-sm font-semibold text-navy">Email <span className="font-normal text-concrete">(optional)</span></label>
-        <input id="email" type="email" autoComplete="email" aria-invalid={!!errors.email} aria-describedby="email-e" className={field} {...register("email")} />
+        <input id="email" type="email" autoComplete="email" inputMode="email" aria-invalid={!!errors.email} aria-describedby="email-e" className={field} {...register("email")} />
         <p id="email-e" className="mt-1 min-h-5 text-sm text-red-700">{err("email")}</p>
       </div>
       <div>
@@ -97,7 +98,8 @@ export function EnquiryForm() {
       </div>
       <div>
         <label htmlFor="quantity" className="text-sm font-semibold text-navy">Estimated Quantity</label>
-        <input id="quantity" placeholder="e.g. 10,000 bricks" className={field} {...register("quantity")} />
+        <input id="quantity" placeholder="e.g. 10,000 bricks" aria-invalid={!!errors.quantity} aria-describedby="quantity-e" className={field} {...register("quantity")} />
+        <p id="quantity-e" className="mt-1 min-h-5 text-sm text-red-700">{err("quantity")}</p>
       </div>
       <div>
         <label htmlFor="location" className="text-sm font-semibold text-navy">Delivery Location *</label>
@@ -106,7 +108,8 @@ export function EnquiryForm() {
       </div>
       <div className="sm:col-span-2">
         <label htmlFor="message" className="text-sm font-semibold text-navy">Message</label>
-        <textarea id="message" rows={4} className={field} {...register("message")} />
+        <textarea id="message" rows={4} aria-invalid={!!errors.message} aria-describedby="message-e" className={field} {...register("message")} />
+        <p id="message-e" className="mt-1 min-h-5 text-sm text-red-700">{err("message")}</p>
       </div>
 
       {status === "error" && (

@@ -49,7 +49,20 @@ export function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-[1320px] flex-col gap-2 px-5 py-6 text-xs sm:flex-row sm:items-center sm:justify-between sm:px-8">
-          <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
+          <div>
+            <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
+            <p className="mt-1">
+              Developed by{" "}
+              <a
+                href="https://www.linkedin.com/in/shankarsan-sahoo"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="focus-ring font-semibold text-white underline-offset-4 transition-colors hover:text-orange hover:underline"
+              >
+                Shankarsan Sahoo
+              </a>
+            </p>
+          </div>
           <Link href="/privacy" className="focus-ring hover:text-white">Privacy Policy</Link>
         </div>
       </div>

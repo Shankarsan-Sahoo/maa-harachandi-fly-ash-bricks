@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { products } from "@/config/products";
 import { Reveal } from "@/components/ui/Reveal";
@@ -28,12 +29,12 @@ export function Products({ heading = "h2" }: { heading?: "h1" | "h2" }) {
                   <div><dt className="text-[10px] font-bold uppercase tracking-[0.2em] text-concrete">Dimensions</dt><dd className="mt-1 font-semibold text-navy">{p.dimensions ?? "Sizes on request"}</dd></div>
                   <div><dt className="text-[10px] font-bold uppercase tracking-[0.2em] text-concrete">Grade</dt><dd className="mt-1 font-semibold text-navy">{p.grade ?? "On request"}</dd></div>
                 </dl>
-                <a
+                <Link
                   href={`/contact?product=${encodeURIComponent(p.name)}#enquiry`}
                   className="focus-ring mt-6 inline-flex min-h-12 items-center justify-between border border-navy/25 px-5 text-sm font-semibold text-navy transition-colors hover:bg-navy hover:text-white"
                 >
                   Enquire about this product <ArrowUpRight className="size-4" aria-hidden />
-                </a>
+                </Link>
               </div>
             </Reveal>
           ))}

@@ -41,7 +41,7 @@ export const site = {
       "https://www.google.com/maps/dir/?api=1&destination=MAA+HARACHANDI+FLY+ASH+BRICKS+Niladripur+Odisha",
   },
   // Configurable, unverified. Set via env on Vercel or edit here.
-  phone: env("NEXT_PUBLIC_PHONE") ?? "+91 90785 04838", // call number
+  phone: env("NEXT_PUBLIC_PHONE") ?? "+91 70087 28967", // call number
   whatsapp: env("NEXT_PUBLIC_WHATSAPP") ?? "917008728967", // enquiries go here (digits with country code)
   email: env("NEXT_PUBLIC_EMAIL"),
   hours: env("NEXT_PUBLIC_HOURS"), // e.g. "Mon to Sat, 9 AM to 6 PM"

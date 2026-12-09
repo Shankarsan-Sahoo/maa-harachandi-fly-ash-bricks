@@ -8,7 +8,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 
 const layout = [
-  "col-span-2 row-span-2", "", "", "", "", "col-span-2", "", "",
+  "col-span-2 row-span-2", "", "", "", "", "col-span-2 md:col-span-4", "", "",
 ];
 
 export function Gallery() {

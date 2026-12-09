@@ -11,7 +11,7 @@ export function WhyChooseUs() {
         <div className="lg:col-span-5 lg:sticky lg:top-28 lg:self-start">
           <SectionHeading eyebrow="Why Choose Us" title="Bricks you can build on, and a supplier you can count on." />
           <Reveal delay={0.1} className="relative mt-10 hidden aspect-[4/3] overflow-hidden lg:block">
-            <Image src="/images/curing.jpg" alt="Fresh fly ash bricks curing in neat rows" fill sizes="40vw" className="object-cover" />
+            <Image src="/images/yard-pallets.jpg" alt="Rows of brick pallets in the stock yard" fill sizes="40vw" className="object-cover" />
           </Reveal>
         </div>
         <ul className="divide-y divide-navy/12 border-y border-navy/12 lg:col-span-7">

@@ -22,6 +22,7 @@ export function Applications() {
             </Reveal>
           ))}
         </ul>
+        <p className="mt-6 text-xs text-concrete">Residential, boundary wall and institutional images are illustrative.</p>
       </div>
     </section>
   );

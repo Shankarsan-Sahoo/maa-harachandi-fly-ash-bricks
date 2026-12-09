@@ -20,18 +20,16 @@ export const reasons = [
 export const applications = [
   { title: "Residential Buildings", image: "/images/building.jpg", alt: "Two-storey house under construction with brick walls", text: "Homes and apartment blocks." },
   { title: "Boundary Walls", image: "/images/wall.jpg", alt: "Brick boundary wall of an institutional building", text: "Compound and enclosure walls." },
-  { title: "Commercial Construction", image: "/images/hero.jpg", alt: "Rows of stacked fly ash bricks in a yard", text: "Shops, offices and showrooms." },
+  { title: "Commercial Construction", image: "/images/yard-pallets-wide.jpg", alt: "Pallets of stacked bricks in the open yard beside the production shed", text: "Shops, offices and showrooms." },
   { title: "Institutional Buildings", image: "/images/wall.jpg", alt: "Institutional building with brick walls", text: "Schools and public buildings." },
-  { title: "Infrastructure Projects", image: "/images/dispatch.jpg", alt: "Bricks being loaded for a project site", text: "Site walls and support structures." },
+  { title: "Infrastructure Projects", image: "/images/pallet-mhfb.jpg", alt: "Pallet of stacked bricks marked MHFB", text: "Site walls and support structures." },
 ] as const;
 
 export const gallery = [
-  { src: "/images/hero.jpg", alt: "Rows of stacked fly ash bricks in a brick yard at golden hour", label: "Brick yard" },
-  { src: "/images/machine.jpg", alt: "Brick moulding machine inside a production shed", label: "Moulding" },
-  { src: "/images/stack.jpg", alt: "Close-up of stacked grey fly ash bricks", label: "Finished bricks" },
-  { src: "/images/mixing.jpg", alt: "Raw material heaps and a pan mixer", label: "Raw materials" },
-  { src: "/images/curing.jpg", alt: "Fresh bricks curing in rows", label: "Curing" },
-  { src: "/images/dispatch.jpg", alt: "Truck being loaded with bricks", label: "Dispatch" },
-  { src: "/images/building.jpg", alt: "House under construction with brick walls", label: "On site" },
-  { src: "/images/wall.jpg", alt: "Boundary wall built with fly ash bricks", label: "Walls" },
+  { src: "/images/yard-pallets-wide.jpg", alt: "Wide view of the brick yard with pallets of stacked bricks and the production shed", label: "Brick yard" },
+  { src: "/images/shed-machine.jpg", alt: "Brick-making machine, wheelbarrows and mixer inside the covered shed", label: "Production shed" },
+  { src: "/images/mixing-machine.jpg", alt: "Mixing pan and brick-making machine under the steel shed", label: "Mixing and moulding" },
+  { src: "/images/brick-closeup.jpg", alt: "Close-up of a stacked brick embossed with MHFB", label: "MHFB bricks" },
+  { src: "/images/pallet-mhfb.jpg", alt: "Pallet of stacked bricks, each embossed MHFB, with trees behind", label: "Stacked pallets" },
+  { src: "/images/yard-pallets.jpg", alt: "Rows of brick pallets in the yard", label: "Stock yard" },
 ] as const;

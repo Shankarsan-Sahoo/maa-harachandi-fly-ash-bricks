@@ -20,8 +20,8 @@ export const products: Product[] = [
     slug: "standard-fly-ash-bricks",
     name: "Fly Ash Bricks",
     category: "Standard range",
-    image: "/images/stack.jpg",
-    alt: "Stacked grey fly ash bricks",
+    image: "/images/brick-closeup.jpg",
+    alt: "Close-up of a stacked brick embossed with MHFB",
     dimensions: null,
     grade: null,
     description:
@@ -31,8 +31,8 @@ export const products: Product[] = [
     slug: "bulk-project-supply",
     name: "Bulk Project Supply",
     category: "Builders and contractors",
-    image: "/images/dispatch.jpg",
-    alt: "Truck loaded with stacked fly ash bricks for dispatch",
+    image: "/images/pallet-mhfb.jpg",
+    alt: "Pallets of stacked MHFB bricks ready for supply",
     dimensions: null,
     grade: null,
     description:
@@ -42,8 +42,8 @@ export const products: Product[] = [
     slug: "custom-sizes-grades",
     name: "Other Sizes and Grades",
     category: "On enquiry",
-    image: "/images/machine.jpg",
-    alt: "Brick compression moulding machine in a production shed",
+    image: "/images/mixing-machine.jpg",
+    alt: "Mixing pan and brick-making machine under the production shed",
     dimensions: null,
     grade: null,
     description:

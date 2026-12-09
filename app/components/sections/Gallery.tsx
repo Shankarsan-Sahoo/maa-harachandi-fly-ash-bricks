@@ -50,7 +50,6 @@ export function Gallery() {
             ))}
           </ul>
         </Reveal>
-        <p className="mt-6 text-xs text-concrete">Illustrative imagery. Photographs of our own facility will replace these as they are added.</p>
       </div>
 
       <AnimatePresence>

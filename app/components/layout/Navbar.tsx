@@ -8,6 +8,7 @@ import { Menu, X } from "lucide-react";
 import { nav, site } from "@/config/site";
 import { buttonClass } from "@/components/ui/Button";
 import { cn } from "@/lib/utils/cn";
+import { SectionLink } from "@/components/ui/SectionLink";
 
 export function Navbar() {
   const pathname = usePathname();
@@ -81,7 +82,7 @@ export function Navbar() {
 
         <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
           {nav.map((n) => (
-            <Link
+            <SectionLink
               key={n.id}
               href={n.href}
               onClick={n.href === "/" ? goHome : undefined}
@@ -96,11 +97,11 @@ export function Navbar() {
               {isActive(n.id) && (
                 <motion.span layoutId="nav-active" className="absolute inset-x-3 -bottom-0.5 h-0.5 bg-orange" />
               )}
-            </Link>
+            </SectionLink>
           ))}
-          <Link href="/#contact" className={cn(buttonClass("primary"), "ml-4 min-h-11 py-2.5")}>
+          <SectionLink href="/#contact" className={cn(buttonClass("primary"), "ml-4 min-h-11 py-2.5")}>
             Request a Quote
-          </Link>
+          </SectionLink>
         </nav>
 
         <button

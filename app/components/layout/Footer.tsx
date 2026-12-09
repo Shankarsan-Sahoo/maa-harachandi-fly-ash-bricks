@@ -4,6 +4,7 @@ import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import { fullAddress, nav, site, telHref } from "@/config/site";
 import { products } from "@/config/products";
 import { HomeLogoLink } from "@/components/layout/HomeLogoLink";
+import { SectionLink } from "@/components/ui/SectionLink";
 
 export function Footer() {
   const tel = telHref();
@@ -25,7 +26,7 @@ export function Footer() {
           <h3 className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-white">Explore</h3>
           <ul className="space-y-2.5 text-sm">
             {nav.map((n) => (
-              <li key={n.id}><Link className="focus-ring hover:text-white" href={n.href}>{n.label}</Link></li>
+              <li key={n.id}><SectionLink className="focus-ring hover:text-white" href={n.href}>{n.label}</SectionLink></li>
             ))}
           </ul>
         </nav>

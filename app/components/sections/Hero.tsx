@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import { SectionLink } from "@/components/ui/SectionLink";
 import { motion } from "motion/react";
 import { ArrowDown } from "lucide-react";
 import { ButtonLink } from "@/components/ui/Button";
@@ -42,13 +43,13 @@ export function Hero() {
         </div>
       </div>
 
-      <a href="#about" aria-label="Scroll to the next section" className="focus-ring absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.3em] text-white/70 sm:flex">
+      <SectionLink href="#about" aria-label="Scroll to the next section" className="focus-ring absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.3em] text-white/70 sm:flex">
         Scroll
         <span className="relative block h-12 w-px overflow-hidden bg-white/25">
           <span className="scrollcue absolute inset-0 bg-orange" />
         </span>
         <ArrowDown className="sr-only" />
-      </a>
+      </SectionLink>
     </section>
   );
 }

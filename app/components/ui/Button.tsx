@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { SectionLink } from "@/components/ui/SectionLink";
 import { cn } from "@/lib/utils/cn";
 
 const base =
@@ -18,7 +18,7 @@ export function ButtonLink({
   return external ? (
     <a href={href} className={cls} {...rest}>{children}</a>
   ) : (
-    <Link href={href} className={cls} {...rest}>{children}</Link>
+    <SectionLink href={href} className={cls} {...rest}>{children}</SectionLink>
   );
 }
 
